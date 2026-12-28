@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <!-- Padrão colorido e lúdico inspirado em jogos, blocos, tabuleiro, dominó, dados e aventura -->
+  <g opacity="0.9">
+    <!-- Bloco estilo pixel/aventura (Minecraft/Mario) -->
+    <rect x="30" y="30" width="54" height="54" rx="8" fill="#ef4444" />
+    <text x="57" y="66" font-family="sans-serif" font-size="30" font-weight="900" fill="#fef08a" text-anchor="middle">?</text>
+
+    <!-- Anel dourado (Sonic) -->
+    <circle cx="170" cy="65" r="24" fill="none" stroke="#facc15" stroke-width="8" />
+
+    <!-- Peça de encaixe colorida (Lego) -->
+    <rect x="250" y="35" width="76" height="40" rx="6" fill="#3b82f6" />
+    <rect x="262" y="25" width="16" height="10" rx="3" fill="#60a5fa" />
+    <rect x="298" y="25" width="16" height="10" rx="3" fill="#60a5fa" />
+
+    <!-- Bloco grama/terra pixelado (Minecraft) -->
+    <rect x="390" y="30" width="56" height="56" rx="4" fill="#78350f" />
+    <rect x="390" y="30" width="56" height="18" rx="4" fill="#22c55e" />
+
+    <!-- Dominó -->
+    <rect x="500" y="24" width="44" height="76" rx="8" fill="#f8fafc" />
+    <line x1="504" y1="62" x2="540" y2="62" stroke="#0f172a" stroke-width="3" />
+    <circle cx="522" cy="43" r="4.5" fill="#0f172a" />
+    <circle cx="513" cy="76" r="4" fill="#0f172a" />
+    <circle cx="531" cy="88" r="4" fill="#0f172a" />
+
+    <!-- Casinha/Hotel (Banco Imobiliário) -->
+    <polygon points="85,155 50,185 120,185" fill="#16a34a" />
+    <rect x="58" y="185" width="54" height="38" fill="#22c55e" />
+    <rect x="78" y="198" width="14" height="25" fill="#fef08a" />
+
+    <!-- Estrela / Power-up -->
+    <polygon points="200,150 210,175 236,175 215,192 223,218 200,202 177,218 185,192 164,175 190,175" fill="#eab308" />
+
+    <!-- Território / Estratégia (War) -->
+    <path d="M290,160 L345,150 L370,190 L335,225 L285,205 Z" fill="#a855f7" />
+    <circle cx="325" cy="188" r="7" fill="#fde047" />
+
+    <!-- Dado colorido -->
+    <rect x="440" y="155" width="60" height="60" rx="12" fill="#f97316" />
+    <circle cx="456" cy="171" r="4.5" fill="#ffffff" />
+    <circle cx="484" cy="171" r="4.5" fill="#ffffff" />
+    <circle cx="470" cy="185" r="4.5" fill="#ffffff" />
+    <circle cx="456" cy="199" r="4.5" fill="#ffffff" />
+    <circle cx="484" cy="199" r="4.5" fill="#ffffff" />
+
+    <!-- Peça Lego Amarela -->
+    <rect x="40" y="290" width="80" height="42" rx="6" fill="#eab308" />
+    <rect x="52" y="280" width="16" height="10" rx="3" fill="#fde047" />
+    <rect x="92" y="280" width="16" height="10" rx="3" fill="#fde047" />
+
+    <!-- Carta de jogo -->
+    <rect x="175" y="275" width="52" height="74" rx="8" fill="#ec4899" />
+    <circle cx="201" cy="312" r="12" fill="#fbcfe8" />
+
+    <!-- Espada/Aventura pixel -->
+    <rect x="295" y="275" width="14" height="54" rx="3" fill="#38bdf8" />
+    <rect x="282" y="318" width="40" height="10" rx="3" fill="#f59e0b" />
+
+    <!-- Anel + Raio (Sonic) -->
+    <circle cx="410" cy="310" r="24" fill="none" stroke="#38bdf8" stroke-width="8" />
+    <circle cx="520" cy="310" r="26" fill="#10b981" />
+    <text x="520" y="320" font-family="sans-serif" font-size="26" font-weight="900" fill="#ffffff" text-anchor="middle">$</text>
+
+    <!-- Dominó horizontal -->
+    <rect x="45" y="420" width="86" height="44" rx="8" fill="#f8fafc" />
+    <line x1="88" y1="424" x2="88" y2="460" stroke="#0f172a" stroke-width="3" />
+    <circle cx="66" cy="442" r="4.5" fill="#ef4444" />
+    <circle cx="103" cy="434" r="4" fill="#0f172a" />
+    <circle cx="117" cy="450" r="4" fill="#0f172a" />
+
+    <!-- Bloco Vermelho Lego -->
+    <rect x="195" y="420" width="76" height="40" rx="6" fill="#ef4444" />
+    <rect x="207" y="410" width="16" height="10" rx="3" fill="#f87171" />
+    <rect x="243" y="410" width="16" height="10" rx="3" fill="#f87171" />
+
+    <!-- Dado Azul -->
+    <rect x="330" y="410" width="58" height="58" rx="12" fill="#06b6d4" />
+    <circle cx="346" cy="426" r="4.5" fill="#ffffff" />
+    <circle cx="372" cy="452" r="4.5" fill="#ffffff" />
+
+    <!-- Casa/Propriedade -->
+    <polygon points="480,405 445,435 515,435" fill="#f97316" />
+    <rect x="453" y="435" width="54" height="36" fill="#fb923c" />
+  </g>
+</svg>

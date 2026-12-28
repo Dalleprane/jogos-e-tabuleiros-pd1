@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo Jogos e Tabuleiros PD#1">
+  <defs>
+    <linearGradient id="pd1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <!-- Base do dado/peça de tabuleiro -->
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#pd1Grad)" />
+  <rect x="10" y="10" width="44" height="44" rx="10" fill="none" stroke="#fff7ed" stroke-width="2" stroke-opacity="0.35" />
+  <!-- Pontos de dado estilizados + peão central -->
+  <circle cx="20" cy="20" r="3.2" fill="#ffffff" />
+  <circle cx="44" cy="20" r="3.2" fill="#ffffff" />
+  <circle cx="20" cy="44" r="3.2" fill="#ffffff" />
+  <circle cx="44" cy="44" r="3.2" fill="#ffffff" />
+  <!-- Silhueta minimalista de peão de tabuleiro no centro -->
+  <circle cx="32" cy="26" r="4.5" fill="#ffffff" />
+  <path d="M25.5 41.5 C25.5 35.5 28.5 32.5 32 32.5 C35.5 32.5 38.5 35.5 38.5 41.5 Z" fill="#ffffff" />
+</svg>
