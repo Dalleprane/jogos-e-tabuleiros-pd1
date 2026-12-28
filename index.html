@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogos e Tabuleiros PD#1 — Ofertas no WhatsApp</title>
+  <meta name="description" content="Receba ofertas selecionadas de jogos de tabuleiro, cartas, RPG, quebra-cabeças e roupas temáticas no WhatsApp Jogos e Tabuleiros PD#1. Grátis e sem spam." />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jogos e Tabuleiros PD#1 — Ofertas Conferidas no WhatsApp" />
+  <meta property="og:description" content="Jogos de tabuleiro, cartas, RPG, acessórios e roupas temáticas nas 7 lojas parceiras. Links oficiais de afiliados, sem custo extra." />
+  <meta property="og:image" content="assets/img/logo-pd1.svg" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-pd1.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Faixa superior acessível com botão de pausa -->
+  <div id="top-marquee" class="top-marquee" role="region" aria-label="Aviso de curadoria">
+    <div class="top-marquee__inner">
+      <div class="top-marquee__viewport">
+        <div class="top-marquee__track">
+          🎲 Jogos e Tabuleiros PD#1 • Ofertas conferidas em jogos de tabuleiro, cartas, RPG e roupas temáticas • Links oficiais sem custo extra • Mensagens temporárias de 7 dias para não lotar seu celular.
+        </div>
+      </div>
+      <button id="marquee-toggle" class="top-marquee__toggle" type="button" aria-pressed="false">
+        Pausar
+      </button>
+    </div>
+  </div>
+
+  <!-- Aviso automático para quem abre pelo navegador do Instagram/Facebook/TikTok -->
+  <div id="inapp-banner" class="inapp-banner" role="status" hidden>
+    <div class="inapp-banner__inner">
+      <span>
+        <strong>Dica de acesso:</strong> você abriu pelo navegador interno do app. Se o WhatsApp não abrir direto, toque nos <strong>3 pontinhos (⋯)</strong> e escolha <strong>Abrir no navegador</strong>.
+      </span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/img/logo-pd1.svg" alt="" width="38" height="38" />
+        <span data-brand-name>Jogos e Tabuleiros PD#1</span>
+      </a>
+      <a class="header-cta" href="#" data-whatsapp-group-link target="_blank" rel="noopener noreferrer">
+        Entrar no Grupo
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__badge">🎲 Curadoria diária • Grátis e sem spam</div>
+        <h1 class="hero__title">
+          As melhores ofertas de jogos de tabuleiro, cartas, RPG e estilo geek no seu WhatsApp
+        </h1>
+        <p class="hero__subtitle">
+          No <strong data-brand-name>Jogos e Tabuleiros PD#1</strong>, você recebe apenas promoções conferidas para jogar em grupo, família e amigos — além de acessórios e roupas com referência à cultura de mesa. Tudo com links oficiais de afiliados, sem pagar 1 centavo a mais.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#" data-whatsapp-group-link target="_blank" rel="noopener noreferrer">
+            Entrar no Grupo do WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lojas atendidas e Regra Editorial -->
+    <section class="section" aria-labelledby="stores-title">
+      <div class="container">
+        <h2 id="stores-title" class="section__title">7 Lojas Oficiais Monitoradas</h2>
+        <p class="section__lead">
+          Garimpamos promoções reais e links confiáveis nestas 7 lojas parceiras:
+        </p>
+
+        <div id="stores-grid" class="stores-grid" role="list"></div>
+
+        <div class="editorial-box">
+          <strong>Regra editorial crítica:</strong> os links de <strong>Nike, Shein e Adidas</strong> (e das demais lojas) só entram quando têm relação direta com o objetivo do grupo — roupas com referência a jogos, cartas, RPG, cultura geek/retrô, edições/collabs temáticas ou peças confortáveis voltadas ao público de encontros de jogos. <strong>Nada de ofertas genéricas fora do tema.</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prévia de Ofertas -->
+    <section class="section" aria-labelledby="preview-title">
+      <div class="container">
+        <h2 id="preview-title" class="section__title">Como uma oferta chega no grupo</h2>
+        <p class="section__lead">
+          Veja exemplos ilustrativos do padrão de postagem do <strong data-brand-name>Jogos e Tabuleiros PD#1</strong> (com idioma, base ou expansão, tabela de medidas em roupas e preço conferido):
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar exemplos de ofertas">
+          <button class="filter-btn is-active" type="button" data-offer-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-offer-filter="jogos" aria-pressed="false">Jogos &amp; Cartas</button>
+          <button class="filter-btn" type="button" data-offer-filter="acessorios" aria-pressed="false">RPG &amp; Acessórios</button>
+          <button class="filter-btn" type="button" data-offer-filter="roupas" aria-pressed="false">Roupas Temáticas</button>
+        </div>
+
+        <div id="offers-grid" class="offers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Passo a Passo Real e Privacidade -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="container">
+        <h2 id="steps-title" class="section__title">Como entrar sem erro</h2>
+        <p class="section__lead">
+          O fluxo real ao tocar no botão acima (especialmente se você veio do Instagram):
+        </p>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__num">1</span>
+            <h3>Toque em Entrar</h3>
+            <p>Clique em <strong>Entrar no Grupo do WhatsApp</strong> (ou no Canal, se preferir número oculto).</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">2</span>
+            <h3>Tela de confirmação</h3>
+            <p>Se vier do Instagram, toque em <strong>CONTINUAR</strong> para abrir o convite oficial no WhatsApp.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">3</span>
+            <h3>Confirme no WhatsApp</h3>
+            <p>Toque em <strong>Participar do grupo</strong> e depois em <strong>Entrar no grupo</strong>.</p>
+          </article>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Grupo vs. Canal do WhatsApp</h3>
+            <p>
+              No <strong>Grupo</strong>, apenas administradores enviam mensagens, mas os números dos participantes ficam visíveis na lista. No <strong>Canal</strong> (aba Atualizações), seu número fica 100% oculto para outros membros.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Mensagens temporárias (<span data-temp-days>7</span> dias)</h3>
+            <p>
+              As ofertas do grupo expiram automaticamente após <span data-temp-days>7</span> dias. Assim, seu celular não fica cheio de fotos e links antigos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section__title">Perguntas Frequentes</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1">
+              <span>O grupo Jogos e Tabuleiros PD#1 é gratuito?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="faq-answer" hidden>
+              Sim, 100% gratuito. Nós participamos de programas de afiliados das 7 lojas parceiras: quando você compra pelo nosso link, a loja nos paga uma pequena comissão sem aumentar nenhum centavo no seu preço final.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2">
+              <span>Qualquer pessoa pode mandar mensagem no grupo?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="faq-2" class="faq-answer" hidden>
+              Não. O grupo é fechado para bate-papo paralelo: somente administradores postam ofertas conferidas. Para dúvidas ou contato, utilize o e-mail oficial no rodapé desta página.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3">
+              <span>Por que vocês avisam sobre expansão vs. jogo base e tabela de medidas?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="faq-3" class="faq-answer" hidden>
+              Para evitar compras erradas: uma expansão exige o jogo base para funcionar, e em roupas temáticas (Shein, Nike, Adidas) conferimos se a peça é oficial/licenciada ou inspirada, além de lembrar você de checar a tabela de medidas antes de fechar o pedido.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4">
+              <span>Por que as mensagens somem após 7 dias?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div id="faq-4" class="faq-answer" hidden>
+              Usamos mensagens temporárias de 7 dias para manter o grupo leve, organizado e sem lotar a memória do seu celular com promoções que já expiraram.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong data-brand-name>Jogos e Tabuleiros PD#1</strong><br />
+          <span>Curadoria de jogos de tabuleiro, cartas, RPG e vestuário temático.</span><br />
+          <span>Contato: <a href="#" data-contact-email>contato@SEU-DOMINIO-AQUI.com.br</a></span>
+        </div>
+        <nav class="footer-links" aria-label="Links legais">
+          <a href="privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </nav>
+      </div>
+      <div>
+        © <span data-copyright-year>2026</span> <span data-brand-name>Jogos e Tabuleiros PD#1</span>. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
